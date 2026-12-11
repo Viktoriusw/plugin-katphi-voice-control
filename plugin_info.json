@@ -1,31 +1,45 @@
 {
   "id": "voice_control",
   "name": "Control por voz",
-  "description": "Navega con la voz: habla con el asistente de Katphi para buscar, abrir resultados, cambiar de pestaña, desplazarte o resumir páginas. La voz se transcribe con un servidor local (Whisper) y el asistente usa el modelo que tengas configurado.",
-  "version": "1.0.1",
+  "description": "Habla con el asistente de IA de Katphi: un micrófono junto al botón de enviar del chat convierte tu voz en mensajes para buscar, abrir resultados, cambiar de pestaña, desplazarte o resumir páginas. La voz se transcribe con un servidor local (Whisper) y el asistente usa el modelo que tengas configurado.",
+  "version": "1.2.0",
   "author": "Katphi Team",
   "category": "accessibility",
-  "tags": ["voice", "voz", "accessibility", "assistant", "whisper"],
+  "tags": [
+    "voice",
+    "voz",
+    "accessibility",
+    "assistant",
+    "whisper"
+  ],
   "price": 0,
   "currency": "USD",
   "billing_cycle": "free",
   "trial_days": 0,
   "features": [
-    "Pulsa para hablar (botón o Ctrl+Shift+Espacio)",
-    "Fin de frase automático al dejar de hablar",
+    "Micrófono integrado en el chat del asistente, junto al botón de enviar",
+    "Manos libres: di «Katphi» y tu orden, sin tocar el teclado",
+    "Conversación: tras cada respuesta puedes seguir hablando sin repetir «Katphi»",
+    "Tonos de aviso para saber cuándo escucha sin mirar la pantalla",
+    "Ctrl+Shift+Espacio abre el asistente y empieza a escuchar desde cualquier sitio",
     "Transcripción local con cualquier servidor compatible con /v1/audio/transcriptions",
-    "Todas las acciones del asistente de navegación",
-    "Respuestas leídas en voz alta"
+    "Todas las acciones del asistente por voz; las respuestas aparecen escritas en el chat"
   ],
   "dependencies": [],
   "compatibility": ">=3.5.3",
   "premium": false,
   "icon": "mic",
   "screenshots": [],
-  "permissions": ["microphone", "ui_modification"],
+  "permissions": [
+    "microphone",
+    "ui_modification"
+  ],
   "min_browser_version": "3.5.3",
   "max_browser_version": "999.0.0",
   "changelog": {
+    "1.2.0": "El navegador ya no habla: la voz solo sirve para dar órdenes y dictar, y el asistente responde siempre por escrito en el chat. Se quitan los ajustes de voz de respuesta y las órdenes «repite», «más rápido/despacio» y las de lectura en voz alta; «lee la página» muestra el texto en el chat.",
+    "1.1.0": "El micrófono pasa a la barra de entrada del asistente de IA y los ajustes a su pestaña «Voz»; se quita el botón lateral. Modo manos libres con palabra de activación «Katphi», ventana de conversación, tonos de aviso y órdenes «deja de escuchar», «repite» y «para». Se descartan las frases que Whisper inventa con ruido. Las órdenes dichas tienen prioridad sobre los modos Búsqueda/Abrir del chat.",
+    "1.0.1": "Textos traducibles (español / inglés)",
     "1.0.0": "Versión inicial"
   }
 }

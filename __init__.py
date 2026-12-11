@@ -4,6 +4,7 @@ Voice Control Plugin for Katphi Browser
 Navega con la voz usando el asistente de navegación
 """
 
-__version__ = "1.0.0"
+from voice_control_i18n import tr
+__version__ = "1.2.0"
 __author__ = "Katphi Team"
-__description__ = "Navega con la voz usando el asistente de Katphi y un modelo local"
+__description__ = tr("Habla con el asistente de Katphi: micrófono en el chat y transcripción local")

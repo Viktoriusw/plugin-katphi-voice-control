@@ -5,19 +5,21 @@ Plugin gratuito para el navegador [Katphi](https://katphi.com).
 | | |
 |---|---|
 | Identificador | `voice_control` |
-| Versión | 1.0.1 |
+| Versión | 1.2.0 |
 | Tipo | Gratuito (incluido en el navegador) |
 | Navegador mínimo | 3.5.3 |
 
-Navega con la voz: habla con el asistente de Katphi para buscar, abrir resultados, cambiar de pestaña, desplazarte o resumir páginas. La voz se transcribe con un servidor local (Whisper) y el asistente usa el modelo que tengas configurado.
+Usa Katphi con la voz dentro del asistente de IA: el micrófono está en el propio chat del asistente (junto al botón de enviar) y los ajustes en su pestaña «Voz». Katphi no habla: reconoce lo que dices y el asistente responde por escrito en el chat. La voz se transcribe con un servidor local compatible con Whisper y el asistente usa el modelo que tengas configurado.
 
 ## Funciones
 
-- Pulsa para hablar (botón o Ctrl+Shift+Espacio)
+- Pulsa para hablar (botón del chat o Ctrl+Shift+Espacio)
+- Manos libres: palabra de activación, grabación continua y tonos de aviso
 - Fin de frase automático al dejar de hablar
 - Transcripción local con cualquier servidor compatible con /v1/audio/transcriptions
-- Todas las acciones del asistente de navegación
-- Respuestas leídas en voz alta
+- Todas las órdenes del asistente: navegar, clic por número, dictar y rellenar formularios, leer la página por apartados, buscar con el buscador de la web y usar los plugins (Scraping, Translator, AdBlock...)
+- Correos y símbolos dictados («x arroba proton punto me» → x@proton.me)
+- «Para» o «cancela» detienen la acción en curso
 
 ## Instalación
 
