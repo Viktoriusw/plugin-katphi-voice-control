@@ -13,8 +13,6 @@
     "whisper"
   ],
   "price": 0,
-  "currency": "USD",
-  "billing_cycle": "free",
   "trial_days": 0,
   "features": [
     "Micrófono integrado en el chat del asistente, junto al botón de enviar",
